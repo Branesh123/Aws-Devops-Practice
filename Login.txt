@@ -1,3 +1,2 @@
-
 Login Page Created
-Feature 1 is implemented
+Feature 3 is implemented
