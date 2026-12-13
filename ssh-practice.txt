@@ -1,0 +1,7 @@
+This is my SSH authentication practice.
+
+I have successfully:
+1. Generated an SSH key.
+2. Added my public key to GitHub.
+3. Tested my SSH connection.
+4. Cloned my repository using SSH.
